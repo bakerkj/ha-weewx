@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.1.43](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.42...ha-weewx-v0.1.43) (2026-12-04)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#509](https://github.com/bakerkj/ha-weewx/issues/509)) ([152543b](https://github.com/bakerkj/ha-weewx/commit/152543b2102accb3fc28ebc4e40d279b14177ae1))
+* **deps:** lock file maintenance ([#516](https://github.com/bakerkj/ha-weewx/issues/516)) ([f251e00](https://github.com/bakerkj/ha-weewx/commit/f251e00f9a20dacc138fba82a3c0c6037e09d928))
+* **deps:** update dependency frenck/action-addon-linter to v2.21.3 ([#503](https://github.com/bakerkj/ha-weewx/issues/503)) ([63760c5](https://github.com/bakerkj/ha-weewx/commit/63760c57b25e7cf5ad86e16d2acea9428f70a1f8))
+* **deps:** update dependency nginx-light to v1.26.3-3+deb13u12 ([#514](https://github.com/bakerkj/ha-weewx/issues/514)) ([a793caa](https://github.com/bakerkj/ha-weewx/commit/a793caa4f25809218a3409e67b867492972ee5ac))
+* **deps:** update dependency renovate to v44.259.1 ([#504](https://github.com/bakerkj/ha-weewx/issues/504)) ([ce10624](https://github.com/bakerkj/ha-weewx/commit/ce10624733bb9bf1149d572eb7f5334f0c0f4f49))
+* **deps:** update dependency renovate to v44.260.3 ([#506](https://github.com/bakerkj/ha-weewx/issues/506)) ([137dd32](https://github.com/bakerkj/ha-weewx/commit/137dd324399167d3826e3b8be3ec33883ebd117b))
+* **deps:** update dependency renovate to v44.261.0 ([#508](https://github.com/bakerkj/ha-weewx/issues/508)) ([e8c0918](https://github.com/bakerkj/ha-weewx/commit/e8c0918cf84efac9cdcfe9658061c465858f4f35))
+* **deps:** update dependency renovate to v45 ([#507](https://github.com/bakerkj/ha-weewx/issues/507)) ([68c7d6f](https://github.com/bakerkj/ha-weewx/commit/68c7d6fba405f07329eb19788d3dac53568897c0))
+* **deps:** update frenck/action-addon-linter action to v2.21.3 ([#510](https://github.com/bakerkj/ha-weewx/issues/510)) ([0d2ca0f](https://github.com/bakerkj/ha-weewx/commit/0d2ca0f8c8a887e72af86c37b047186367ec8094))
+* **deps:** update github-actions ([#513](https://github.com/bakerkj/ha-weewx/issues/513)) ([72468eb](https://github.com/bakerkj/ha-weewx/commit/72468eb4ae99d5f1cadee907236d6713913c076d))
+* **deps:** update github-actions ([#515](https://github.com/bakerkj/ha-weewx/issues/515)) ([3385da7](https://github.com/bakerkj/ha-weewx/commit/3385da7ecae65a6b1e580da7e85c8a96c389645e))
+* **deps:** update pre-commit hook python-jsonschema/check-jsonschema to v0.40.0 ([#511](https://github.com/bakerkj/ha-weewx/issues/511)) ([6e1ca0f](https://github.com/bakerkj/ha-weewx/commit/6e1ca0fd84e6871046d7832d1f2dee1b45924407))
+* **deps:** update uv tool to v0.13.12 ([#512](https://github.com/bakerkj/ha-weewx/issues/512)) ([9674708](https://github.com/bakerkj/ha-weewx/commit/96747082ffc7d2a9c0a5c59b24bb9c711e20beb1))
+
 ## [0.1.42](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.41...ha-weewx-v0.1.42) (2026-11-26)
 
 
