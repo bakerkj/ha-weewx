@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.44](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.43...ha-weewx-v0.1.44) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency felddy/weewx-home-assistant to v1.3.3 ([#520](https://github.com/bakerkj/ha-weewx/issues/520)) ([3f05614](https://github.com/bakerkj/ha-weewx/commit/3f05614fb25c8966c34159830ac5cdc838b3ec71))
+* **deps:** update dependency renovate to v45.11.0 ([#523](https://github.com/bakerkj/ha-weewx/issues/523)) ([5279b6b](https://github.com/bakerkj/ha-weewx/commit/5279b6b055476a451688f8db71ef3ba2c9b3e7ba))
+* **deps:** update dependency renovate to v45.6.4 ([#517](https://github.com/bakerkj/ha-weewx/issues/517)) ([9f84bfc](https://github.com/bakerkj/ha-weewx/commit/9f84bfc065ae513dbc3f92c2fbf45e1169a77edb))
+* **deps:** update dependency renovate to v45.6.6 ([#519](https://github.com/bakerkj/ha-weewx/issues/519)) ([35542c9](https://github.com/bakerkj/ha-weewx/commit/35542c9779555c0f9e1c0548041890240808d2b4))
+* **deps:** update dependency renovate to v45.9.1 ([#522](https://github.com/bakerkj/ha-weewx/issues/522)) ([b6bfb61](https://github.com/bakerkj/ha-weewx/commit/b6bfb6150d784c4b5f43cecf29a5f1280656cbb5))
+* **deps:** update uv tool to v0.13.13 ([#521](https://github.com/bakerkj/ha-weewx/issues/521)) ([c519c8c](https://github.com/bakerkj/ha-weewx/commit/c519c8c5a5fe0b6a26e3fa783df80ea08a1f4f94))
+
 ## [0.1.43](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.42...ha-weewx-v0.1.43) (2026-12-04)
 
 
