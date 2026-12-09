@@ -16,7 +16,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     gcc=4:14.2.0-1 \
     git=1:2.47.3-0+deb13u1 \
     golang-go=2:1.24~2 \
-    libc6-dev=2.41-12+deb13u5 \
+    libc6-dev=2.41-12+deb13u6 \
     librtlsdr-dev=2.0.2-2+b1 \
     libusb-1.0-0-dev=2:1.0.28-1 \
     pkg-config=1.8.1-4 \
