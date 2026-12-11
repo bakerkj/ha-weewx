@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.1.44](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.43...ha-weewx-v0.1.44) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#533](https://github.com/bakerkj/ha-weewx/issues/533)) ([a46f9aa](https://github.com/bakerkj/ha-weewx/commit/a46f9aa48ab09c182bb9a3c5a3abd1332bc85536))
+* **deps:** update anthropics/claude-code-action action to v1.0.296 ([#527](https://github.com/bakerkj/ha-weewx/issues/527)) ([9e75828](https://github.com/bakerkj/ha-weewx/commit/9e758285e2adf9c61f0bdec93a268fe9edf7ac19))
+* **deps:** update dependency chaunceygardiner/weewx-skyfield to v2.12.1 ([#524](https://github.com/bakerkj/ha-weewx/issues/524)) ([f64602a](https://github.com/bakerkj/ha-weewx/commit/f64602ae8acb163c51c11c9d8b7a984992de7592))
+* **deps:** update dependency felddy/weewx-home-assistant to v1.3.3 ([#520](https://github.com/bakerkj/ha-weewx/issues/520)) ([3f05614](https://github.com/bakerkj/ha-weewx/commit/3f05614fb25c8966c34159830ac5cdc838b3ec71))
+* **deps:** update dependency libc6-dev to v2.41-12+deb13u6 ([#525](https://github.com/bakerkj/ha-weewx/issues/525)) ([3797e53](https://github.com/bakerkj/ha-weewx/commit/3797e538c61e6a4940a683f4b1f499bae1c08502))
+* **deps:** update dependency renovate to v45.11.0 ([#523](https://github.com/bakerkj/ha-weewx/issues/523)) ([5279b6b](https://github.com/bakerkj/ha-weewx/commit/5279b6b055476a451688f8db71ef3ba2c9b3e7ba))
+* **deps:** update dependency renovate to v45.22.0 ([#529](https://github.com/bakerkj/ha-weewx/issues/529)) ([c146d28](https://github.com/bakerkj/ha-weewx/commit/c146d2809c4ee27366a34174385779ca5034a3ab))
+* **deps:** update dependency renovate to v45.30.1 ([#532](https://github.com/bakerkj/ha-weewx/issues/532)) ([a451eaf](https://github.com/bakerkj/ha-weewx/commit/a451eaf0e7919c26bb0ec327dfae455a8f848e20))
+* **deps:** update dependency renovate to v45.6.4 ([#517](https://github.com/bakerkj/ha-weewx/issues/517)) ([9f84bfc](https://github.com/bakerkj/ha-weewx/commit/9f84bfc065ae513dbc3f92c2fbf45e1169a77edb))
+* **deps:** update dependency renovate to v45.6.6 ([#519](https://github.com/bakerkj/ha-weewx/issues/519)) ([35542c9](https://github.com/bakerkj/ha-weewx/commit/35542c9779555c0f9e1c0548041890240808d2b4))
+* **deps:** update dependency renovate to v45.9.1 ([#522](https://github.com/bakerkj/ha-weewx/issues/522)) ([b6bfb61](https://github.com/bakerkj/ha-weewx/commit/b6bfb6150d784c4b5f43cecf29a5f1280656cbb5))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#531](https://github.com/bakerkj/ha-weewx/issues/531)) ([3d9e2b0](https://github.com/bakerkj/ha-weewx/commit/3d9e2b0ae4c6b680430d4c386de9ca8a41458017))
+* **deps:** update pre-commit hook rbubley/mirrors-prettier to v3.10.2 ([#526](https://github.com/bakerkj/ha-weewx/issues/526)) ([cc7f194](https://github.com/bakerkj/ha-weewx/commit/cc7f194a3717b4ad1556ee2bc79b1961df09423b))
+* **deps:** update pre-commit hooks ([#530](https://github.com/bakerkj/ha-weewx/issues/530)) ([820f0b9](https://github.com/bakerkj/ha-weewx/commit/820f0b965f9728d13bea0603fb28c3da9e13eaf5))
+* **deps:** update uv tool to v0.13.13 ([#521](https://github.com/bakerkj/ha-weewx/issues/521)) ([c519c8c](https://github.com/bakerkj/ha-weewx/commit/c519c8c5a5fe0b6a26e3fa783df80ea08a1f4f94))
+* **deps:** update uv tool to v0.13.14 ([#528](https://github.com/bakerkj/ha-weewx/issues/528)) ([2926e15](https://github.com/bakerkj/ha-weewx/commit/2926e1543239a286394aaaff367a39efa1e9c554))
+
 ## [0.1.43](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.42...ha-weewx-v0.1.43) (2026-12-04)
 
 
