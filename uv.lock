@@ -195,7 +195,7 @@ requires-dist = [
     { name = "six", specifier = ">=1.16" },
     { name = "skyfield", specifier = ">=1.47" },
     { name = "weewx", specifier = "==5.6.0" },
-    { name = "weewx-home-assistant", url = "https://github.com/felddy/weewx-home-assistant/archive/v1.3.3.zip" },
+    { name = "weewx-home-assistant", url = "https://github.com/felddy/weewx-home-assistant/archive/v1.3.4.zip" },
 ]
 
 [package.metadata.requires-dev]
@@ -597,13 +597,13 @@ wheels = [
 
 [[package]]
 name = "weewx-home-assistant"
-version = "1.3.3"
-source = { url = "https://github.com/felddy/weewx-home-assistant/archive/v1.3.3.zip" }
+version = "1.3.4"
+source = { url = "https://github.com/felddy/weewx-home-assistant/archive/v1.3.4.zip" }
 dependencies = [
     { name = "paho-mqtt" },
     { name = "pydantic" },
 ]
-sdist = { hash = "sha256:88c0566428fbb9a40c5c56179abd6e585ff5026885a30c4eef55bf5ca0933a26" }
+sdist = { hash = "sha256:af0db523ab7f5e8512d578b9317f16401baae49969ce6dd44590fc02c534324d" }
 
 [package.metadata]
 requires-dist = [
