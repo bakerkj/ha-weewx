@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.45](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.44...ha-weewx-v0.1.45) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#541](https://github.com/bakerkj/ha-weewx/issues/541)) ([ca3a593](https://github.com/bakerkj/ha-weewx/commit/ca3a5932c12205db9d536a43f7159055bd8f65cc))
+* **deps:** update dependency felddy/weewx-home-assistant to v1.3.4 ([#536](https://github.com/bakerkj/ha-weewx/issues/536)) ([7c281c2](https://github.com/bakerkj/ha-weewx/commit/7c281c21d873f14d7fd050562f070104b64ab86a))
+* **deps:** update dependency renovate to v45.38.0 ([#539](https://github.com/bakerkj/ha-weewx/issues/539)) ([b555cb4](https://github.com/bakerkj/ha-weewx/commit/b555cb45edef7bcf504568573b90bc2d7113c6e0))
+* **deps:** update github-actions ([#537](https://github.com/bakerkj/ha-weewx/issues/537)) ([c20ec3f](https://github.com/bakerkj/ha-weewx/commit/c20ec3f47e3a18a0f1a177afbcc3b6b443e76b6a))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#543](https://github.com/bakerkj/ha-weewx/issues/543)) ([fba1361](https://github.com/bakerkj/ha-weewx/commit/fba1361f4e08b322a463a1255d8bb87074279100))
+* **deps:** update pre-commit hook rbubley/mirrors-prettier to v3.10.3 ([#538](https://github.com/bakerkj/ha-weewx/issues/538)) ([b09431a](https://github.com/bakerkj/ha-weewx/commit/b09431af2781db4a002fac7a74bb6e904dcf4ffe))
+* **deps:** update pre-commit hooks ([#542](https://github.com/bakerkj/ha-weewx/issues/542)) ([ed358eb](https://github.com/bakerkj/ha-weewx/commit/ed358eb72a5b5af98cc20530ceb060255aae4638))
+* **deps:** update uv tool to v0.13.15 ([#534](https://github.com/bakerkj/ha-weewx/issues/534)) ([7b8c575](https://github.com/bakerkj/ha-weewx/commit/7b8c575e888a1856eb78d59cd82f6b7a87328d1d))
+* **deps:** update uv tool to v0.14.0 ([#540](https://github.com/bakerkj/ha-weewx/issues/540)) ([9799bbd](https://github.com/bakerkj/ha-weewx/commit/9799bbd55ced98cf7f23e1ceb84e3715d35391d3))
+
 ## [0.1.44](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.43...ha-weewx-v0.1.44) (2026-12-11)
 
 
