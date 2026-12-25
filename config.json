@@ -15,6 +15,7 @@
   "udev": true,
   "host_network": true,
   "ingress": true,
+  "panel_admin": false,
   "panel_icon": "mdi:weather-partly-cloudy",
   "panel_title": "WeeWX",
   "map": [
