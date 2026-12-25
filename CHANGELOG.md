@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.46](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.45...ha-weewx-v0.1.46) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency felddy/weewx-home-assistant to v1.3.5 ([#546](https://github.com/bakerkj/ha-weewx/issues/546)) ([db8774f](https://github.com/bakerkj/ha-weewx/commit/db8774fbaa704accfbc8a1e5d27a0a3b4dce22e8))
+* **deps:** update dependency renovate to v45.48.0 ([#547](https://github.com/bakerkj/ha-weewx/issues/547)) ([5adb4e9](https://github.com/bakerkj/ha-weewx/commit/5adb4e9fdb37a1248157763177e64724d40a9b42))
+* **deps:** update dependency renovate to v45.48.4 ([#550](https://github.com/bakerkj/ha-weewx/issues/550)) ([6e22c80](https://github.com/bakerkj/ha-weewx/commit/6e22c8096907922352b6faa00b3f83c1fc23a3df))
+* **deps:** update j178/prek-action action to v3.1.3 ([#544](https://github.com/bakerkj/ha-weewx/issues/544)) ([a14e5b8](https://github.com/bakerkj/ha-weewx/commit/a14e5b894078483db58bb572b0e1cd65e4f987cc))
+
 ## [0.1.45](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.44...ha-weewx-v0.1.45) (2026-12-19)
 
 
