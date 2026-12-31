@@ -160,6 +160,13 @@ shows in the HA sidebar with no extra configuration.
 You can also drop arbitrary static files (HTML, CSS, JS, images) into
 `/config/www/` and they will be served alongside.
 
+The panel is available to every Home Assistant user, not just administrators.
+Every file under `/config/www/` is served, and folders without an index page
+show a listing of their contents, so don't put private files there. Anything you
+expose through
+[`/config/nginx-extra.conf`](#adding-redirects-and-other-server-scope-directives)
+is visible to all users too.
+
 ### Caching & compression
 
 Responses are compressed on the wire (brotli when the client offers it, gzip
