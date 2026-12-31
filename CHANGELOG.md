@@ -1,5 +1,33 @@
 # Changelog
 
+## [0.1.46](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.45...ha-weewx-v0.1.46) (2026-12-31)
+
+
+### Bug Fixes
+
+* allow non-admin users to access WeeWX ingress ([#549](https://github.com/bakerkj/ha-weewx/issues/549)) ([93f3683](https://github.com/bakerkj/ha-weewx/commit/93f368331fa0c540b71a5841b776559d133cab01))
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#548](https://github.com/bakerkj/ha-weewx/issues/548)) ([5d2b9ef](https://github.com/bakerkj/ha-weewx/commit/5d2b9efec6ade3241a4008e9c21dfd3b594423e9))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.5 ([#554](https://github.com/bakerkj/ha-weewx/issues/554)) ([a7343e0](https://github.com/bakerkj/ha-weewx/commit/a7343e014aedb2af25a30922a31c597fa352d33b))
+* **deps:** update dependency chaunceygardiner/weewx-loopdata to v8.0.8 ([#555](https://github.com/bakerkj/ha-weewx/issues/555)) ([03a7fac](https://github.com/bakerkj/ha-weewx/commit/03a7fac525122ef30b8ccc85149987d0fb14e950))
+* **deps:** update dependency felddy/weewx-home-assistant to v1.3.5 ([#546](https://github.com/bakerkj/ha-weewx/issues/546)) ([db8774f](https://github.com/bakerkj/ha-weewx/commit/db8774fbaa704accfbc8a1e5d27a0a3b4dce22e8))
+* **deps:** update dependency frenck/action-addon-linter to v3 ([#552](https://github.com/bakerkj/ha-weewx/issues/552)) ([91a3feb](https://github.com/bakerkj/ha-weewx/commit/91a3feb81f49719389d840f9e32c6fba7a2fa9cf))
+* **deps:** update dependency renovate to v45.48.0 ([#547](https://github.com/bakerkj/ha-weewx/issues/547)) ([5adb4e9](https://github.com/bakerkj/ha-weewx/commit/5adb4e9fdb37a1248157763177e64724d40a9b42))
+* **deps:** update dependency renovate to v45.48.4 ([#550](https://github.com/bakerkj/ha-weewx/issues/550)) ([6e22c80](https://github.com/bakerkj/ha-weewx/commit/6e22c8096907922352b6faa00b3f83c1fc23a3df))
+* **deps:** update dependency renovate to v45.56.2 ([#556](https://github.com/bakerkj/ha-weewx/issues/556)) ([88bcb69](https://github.com/bakerkj/ha-weewx/commit/88bcb6967074e5a4fdf35ae8efcd25f833d35ef1))
+* **deps:** update dependency renovate to v45.60.3 ([#557](https://github.com/bakerkj/ha-weewx/issues/557)) ([527bf23](https://github.com/bakerkj/ha-weewx/commit/527bf2389ea1261fe3079461b4cd13d2a1cbc34a))
+* **deps:** update ghcr.io/home-assistant/base-debian docker tag to trixie-2026.12.0 ([#551](https://github.com/bakerkj/ha-weewx/issues/551)) ([74aefc2](https://github.com/bakerkj/ha-weewx/commit/74aefc2564cde94253ef733fc1ea5be4f951a294))
+* **deps:** update j178/prek-action action to v3.1.3 ([#544](https://github.com/bakerkj/ha-weewx/issues/544)) ([a14e5b8](https://github.com/bakerkj/ha-weewx/commit/a14e5b894078483db58bb572b0e1cd65e4f987cc))
+* **deps:** update pre-commit hook aleksac/hadolint-py to v2.19.0 ([#553](https://github.com/bakerkj/ha-weewx/issues/553)) ([bed0107](https://github.com/bakerkj/ha-weewx/commit/bed0107f60473100e7ef5db84b9e58b337d3a9dd))
+
+
+### Documentation
+
+* note that all users can open the ingress panel ([#558](https://github.com/bakerkj/ha-weewx/issues/558)) ([3d6c0bc](https://github.com/bakerkj/ha-weewx/commit/3d6c0bc822aaed0fe619e6f9895d30e234f69634))
+
 ## [0.1.45](https://github.com/bakerkj/ha-weewx/compare/ha-weewx-v0.1.44...ha-weewx-v0.1.45) (2026-12-19)
 
 
