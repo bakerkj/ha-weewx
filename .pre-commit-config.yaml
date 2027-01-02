@@ -85,7 +85,7 @@ repos:
         args: ["-w", "-i", "2", "-ci"]
 
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.19.0
+    rev: v2.20.0
     hooks:
       - id: hadolint
         args: ["--ignore", "DL3006", "--ignore", "DL3008", "--ignore", "DL3059"]
